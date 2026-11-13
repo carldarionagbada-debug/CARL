@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#FFFFFF" />
+  <!-- BPI Gold Crown -->
+  <g fill="#D8AC1B">
+    <circle cx="256" cy="86" r="14" />
+    <path d="M180 174C160 164 150 142 157 122C164 102 188 94 214 103C226 90 238 86 256 86C274 86 286 90 298 103C324 94 348 102 355 122C362 142 352 164 332 174H180ZM188 158H216C209 140 209 124 218 114C200 109 181 116 176 130C172 141 177 151 188 158ZM238 158H274C280 137 274 114 256 105C238 114 232 137 238 158ZM296 158H324C335 151 340 141 336 130C331 116 312 109 294 114C303 124 303 140 296 158Z" />
+    <rect x="176" y="182" width="160" height="18" rx="7" />
+  </g>
+  <!-- BPI Crest Shield -->
+  <path
+    d="M150 216H362L388 362L256 452L124 362L150 216Z"
+    fill="#D8AC1B"
+  />
+  <!-- Left Shield Half (White field + Gold Tower) -->
+  <path
+    d="M168 232H250V428L144 355L168 232Z"
+    fill="#FFFFFF"
+  />
+  <g fill="#D8AC1B">
+    <!-- Tower battlements -->
+    <rect x="184" y="258" width="12" height="14" />
+    <rect x="203" y="258" width="12" height="14" />
+    <rect x="222" y="258" width="12" height="14" />
+    <rect x="184" y="270" width="50" height="14" />
+    <!-- Tower body -->
+    <path d="M190 284H228L234 368H184L190 284Z" />
+    <!-- Tower base -->
+    <rect x="178" y="368" width="62" height="13" rx="2" />
+    <!-- Tower windows -->
+    <rect x="203" y="297" width="12" height="12" fill="#FFFFFF" />
+    <rect x="203" y="319" width="12" height="12" fill="#FFFFFF" />
+    <rect x="203" y="341" width="12" height="13" fill="#FFFFFF" />
+  </g>
+  <!-- Right Shield Half (Gold field + White Lion Rampant) -->
+  <g fill="#FFFFFF">
+    <circle cx="305" cy="272" r="13" />
+    <path d="M295 256L305 246L315 256H295Z" />
+    <path d="M292 285C282 289 273 299 273 309C273 315 280 315 284 309L294 300L290 333L275 353C271 359 277 364 282 360L298 345L303 375C304 383 313 383 315 375L318 341L331 360C335 365 342 362 340 354L325 327L324 302L336 309C342 312 347 305 342 299L322 283C314 277 301 279 292 285Z" />
+    <path d="M325 322C340 315 347 298 342 279C340 271 347 268 351 275C358 298 349 322 329 331Z" />
+  </g>
+</svg>

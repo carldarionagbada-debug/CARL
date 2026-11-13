@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#007DFE" />
+  <!-- Outer dark navy C-arc -->
+  <path
+    d="M304 132.5C277.4 114.4 245.3 104 211 104C121 104 48 177 48 267C48 357 121 430 211 430C245.3 430 277.4 419.6 304 401.5"
+    stroke="#062B8C"
+    stroke-width="38"
+    stroke-linecap="round"
+  />
+  <!-- Bold white G -->
+  <path
+    d="M274 196.5C257.6 181.2 235.6 172 211.5 172C160.4 172 119 213.4 119 264.5C119 315.6 160.4 357 211.5 357C259.2 357 298.5 320.9 303.5 274.5H218"
+    stroke="#FFFFFF"
+    stroke-width="44"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Inner sky-blue wave arc -->
+  <path
+    d="M356 190C374 211.5 384.5 238.5 384.5 267.5C384.5 296.5 374 323.5 356 345"
+    stroke="#63C7FF"
+    stroke-width="36"
+    stroke-linecap="round"
+  />
+  <!-- Outer sky-blue wave arc -->
+  <path
+    d="M416 154C442.5 185.5 458 225 458 267.5C458 310 442.5 349.5 416 381"
+    stroke="#63C7FF"
+    stroke-width="36"
+    stroke-linecap="round"
+  />
+</svg>

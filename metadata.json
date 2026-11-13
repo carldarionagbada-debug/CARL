@@ -1,0 +1,6 @@
+{
+  "name": "Nexus — Customizable Crypto Wallet",
+  "description": "A sleek, customizable cryptocurrency wallet dashboard for managing digital assets, tracking portfolio performance, and personalizing token watchlists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
